@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="ComputerWinkel/ComputerWinkel.csproj" />
+  <Project Path="FastfoodRestaurant/FastfoodRestaurant.csproj" />
+  <Project Path="Pokedex/Pokedex.csproj" />
+  <Project Path="Project CodeChella/Project CodeChella.csproj" />
+  <Project Path="Speelkaarten/Speelkaarten.csproj" />
+</Solution>
